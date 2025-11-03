@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>index site</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- LOGIN -->
+    <div id="loginContainer" class="form-container">
+      <h1 class="logo">index</h1>
+      <input type="text" id="loginUser" placeholder="Usuário" autocomplete="username" />
+      <input type="password" id="loginPass" placeholder="Senha" autocomplete="current-password" />
+      <div class="inline-status" id="loginStatus"></div>
+      <div class="controls-row">
+        <label><input type="checkbox" id="showLoginPass"> Mostrar senha</label>
+      </div>
+      <button id="btnLogin">Entrar</button>
+      <p>Não tem conta? <a href="#" id="toRegister">Cadastre-se</a></p>
+    </div>
+
+    <!-- REGISTER -->
+    <div id="registerContainer" class="form-container hidden">
+      <h1 class="logo">Cadastro 💙</h1>
+      <input type="text" id="regUser" placeholder="Escolha um usuário" autocomplete="username" />
+      <input type="password" id="regPass" placeholder="Crie uma senha" autocomplete="new-password" />
+      <input type="password" id="regPassConfirm" placeholder="Confirme a senha" />
+      <div class="inline-status" id="regStatus"></div>
+      <div class="controls-row">
+        <label><input type="checkbox" id="showRegPass"> Mostrar senhas</label>
+      </div>
+      <button id="btnRegister">Cadastrar</button>
+      <p>Já tem conta? <a href="#" id="toLogin">Entrar</a></p>
+    </div>
+  </div>
+
+  <div id="message" class="message hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
